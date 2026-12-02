@@ -27,13 +27,6 @@ Isso abre o emulador Android, instala o app e o abre. Requisitos, comandos de de
 telas estão em [`app/README.md`](app/README.md). As contas de teste (administradora, doador e interessado)
 estão em [`supabase/README.md`](supabase/README.md).
 
-## Testes
-
-```bash
-cd app && npm test && npm run typecheck && npm run lint   # regras do app, tipos e lint
-cd .. && node --test supabase/testes/                      # autorização no banco real
-```
-
 ## Documentação
 
 O Documento de Arquitetura de Software está em `docs/arquitetura/` (DOCX e PDF), com a matriz de
